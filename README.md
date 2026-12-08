@@ -170,5 +170,5 @@ Gain = 6.5DBI
 
 ## Conclusion
 
-A rectangular microstrip patch antenna was designed and simulated at 2.4 GHz using Ansys HFSS.
+A rectangular microstrip patch antenna was designed and simulated at 2.4 GHz using Ansys HFSS..
 
